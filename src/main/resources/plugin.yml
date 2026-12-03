@@ -1,6 +1,6 @@
 name: ElytraRoofPatch
 main: io.github.izdabait.rooflimiter.rooflimiter
-version: 2.1.3-lakuna.1
+version: 2.1.3-lakuna.2
 api-version: '1.21'
 author: io.github.izdabait
 description: A plugin made to patch people from flying too fast on the nether roof with the elytra.
